@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # CareConnect – Clinic Management System
 
 A full-stack web application designed to simplify clinic operations by managing doctors, patients, appointments, and consultations through role-based access.
@@ -89,3 +90,7 @@ cd Clinic-Management-System
 ```bash
 cd server
 npm
+=======
+# CareConnect-Clinic-Management-System
+Full-stack clinic management system using React, Node.js, Express and MongoDB.
+>>>>>>> 41be4873cc21559c99a1df9bffb9a730b9e14791
