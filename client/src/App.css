@@ -1,0 +1,14 @@
+.home {
+  max-width: 40rem;
+  margin: 4rem auto;
+  padding: 0 1.5rem;
+  font-family: sans-serif;
+}
+
+.home h1 {
+  margin-bottom: 0.5rem;
+}
+
+.home p {
+  font-size: 1.125rem;
+}
